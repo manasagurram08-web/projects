@@ -1,0 +1,27 @@
+body{
+    background-image: url("image.jpeg");
+    font-size: large;
+    font-display: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+h1{
+    color:black;
+    font-size: 200-larger;
+    text-align: center;
+}
+h2{
+    font-size: 400-larger;
+    text-align: center;
+}
+button{
+    display: block;
+    margin: auto;
+    padding: 10px 20px;
+    font-size: larger;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
